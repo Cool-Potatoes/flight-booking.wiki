@@ -3,7 +3,7 @@
 <details>
     <summary>1. 안정적인 대규모 트래픽 처리</summary>
     <ul>
-      <li><a href="#">대기열</a></li>
+      <li><a href="https://github.com/Cool-Potatoes/flight-booking/wiki/대기열">대기열</a></li>
     </ul>
   </details>
   <details>
