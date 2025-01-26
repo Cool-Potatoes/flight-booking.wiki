@@ -9,31 +9,31 @@
   <details>
     <summary>2. 서버 성능 및 처리 효율 최적화</summary>
     <ul>
-      <li><a href="#">캐싱</a></li>
-      <li><a href="#">쿼리 개선</a></li>
-      <li><a href="#">서버 간 통신 최적화</a></li>
-      <li><a href="#">시스템 최적화</a></li>
+      <li><a href="https://github.com/Cool-Potatoes/flight-booking/wiki/캐싱">캐싱</a></li>
+      <li><a href="https://github.com/Cool-Potatoes/flight-booking/wiki/쿼리-개선">쿼리 개선</a></li>
+      <li><a href="https://github.com/Cool-Potatoes/flight-booking/wiki/서버-간-통신-최적화">서버 간 통신 최적화</a></li>
+      <li><a href="https://github.com/Cool-Potatoes/flight-booking/wiki/시스템-최적화">시스템 최적화</a></li>
     </ul>
   </details>
   <details>
     <summary>3. 동시성 제어</summary>
     <ul>
-<li><a href="">DB Lock</a></li>
+<li><a href="https://github.com/Cool-Potatoes/flight-booking/wiki/DB-Lock">DB Lock</a></li>
     </ul>
   </details>
   <details>
     <summary>4. 서비스 간 독립성 및 확장성 확보</summary>
     <ul>
-<li><a href="">MSA</a></li>
-<li><a href="">CI/CD</a></li>
-<li><a href="">인증 처리</a></li>
+<li><a href="https://github.com/Cool-Potatoes/flight-booking/wiki/MSA">MSA</a></li>
+<li><a href="https://github.com/Cool-Potatoes/flight-booking/wiki/CI-CD">CI/CD</a></li>
+<li><a href="https://github.com/Cool-Potatoes/flight-booking/wiki/인증-처리">인증 처리</a></li>
     </ul>
   </details>
   <details>
     <summary>5. 사용자 편의성 증대</summary>
     <ul>
-<li><a href="">비동기 처리</a></li>
-<li><a href="">결제 실패 재처리 시스템</a></li>
+<li><a href="https://github.com/Cool-Potatoes/flight-booking/wiki/비동기-처리">비동기 처리</a></li>
+<li><a href="https://github.com/Cool-Potatoes/flight-booking/wiki/결제-실패-재처리-시스템">결제 실패 재처리 시스템</a></li>
     </ul>
   </details>
 
