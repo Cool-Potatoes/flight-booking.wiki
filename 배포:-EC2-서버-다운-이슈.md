@@ -12,15 +12,24 @@
 
 **1. 스왑 메모리 추가**
 - EC2 인스턴스에서 스왑 공간을 추가하여 메모리 부족 문제를 완화:<br>
-`sudo fallocate -l 1G /swapfile   # 1GB 스왑 파일 생성`<br>
-`sudo chmod 600 /swapfile        # 권한 설정`<br>
-`sudo mkswap /swapfile           # 스왑 영역으로 설정`<br>
-`sudo swapon /swapfile           # 스왑 활성화`<br>
-`echo '/swapfile swap swap defaults 0 0' | sudo tee -a /etc/fstab  # 부팅 시 자동 적용`
+```sudo fallocate -l 1G /swapfile   # 1GB 스왑 파일 생성
+sudo chmod 600 /swapfile        # 권한 설정
+sudo mkswap /swapfile           # 스왑 영역으로 설정
+sudo swapon /swapfile           # 스왑 활성화
+echo '/swapfile swap swap defaults 0 0' | sudo tee -a /etc/fstab  # 부팅 시 자동 적용
+```
 
 **2. Docker Compose에 리소스 제한 추가**
 - Docker Compose 파일에 컨테이너별 리소스 제한을 설정하여 과도한 메모리 및 CPU 사용 
-  <img width="623" alt="스크린샷 2025-01-26 오후 1 51 59" src="https://github.com/user-attachments/assets/ec9c108f-677d-468e-a93f-e7a7f33fccf5" />
+```deploy:
+  resources:
+    limits:
+      cpus: "0.5"          # 최대 0.5 vCPU 사용
+      memory: 512M         # 최대 512MB 메모리 사용
+    reservations:
+      cpus: "0.2"          # 최소 0.2 vCPU 예약
+      memory: 256M         # 최소 256MB 메모리 예약
+```
 
 **3. EC2 인스턴스 업그레이드**
 - t2.micro → t3.micro → t3.medium→t3.large으로 점진적으로 업그레이드.
