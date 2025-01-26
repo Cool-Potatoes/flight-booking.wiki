@@ -1,4 +1,4 @@
-## 💡 기술적 의사결정
+# 💡 기술적 의사결정
 
 ### 1. 안정적인 대규모 트래픽 처리
 - [대기열](https://github.com/Cool-Potatoes/flight-booking/wiki/대기열)
@@ -23,7 +23,7 @@
 
 ---
 
-## 💥 트러블슈팅
+# 💥 트러블슈팅
 
 - [Kafka, Redis: 서비스 성능 향상](https://github.com/Cool-Potatoes/flight-booking/wiki/Kafka,-Redis-서비스-성능-향상)
 - [Kafka: 메타데이터 전송 문제](https://github.com/Cool-Potatoes/flight-booking/wiki/Kafka:-메타데이터-전송-문제)
