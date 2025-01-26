@@ -41,7 +41,7 @@
 
 <h1>💥 트러블슈팅</a></h1>
 <ul>
-<li><a href="#">Kafka, Redis: 서비스 성능 향상</a></li>
+<li><a href="https://github.com/Cool-Potatoes/flight-booking/wiki/Kafka,-Redis-서비스-성능-향상">Kafka, Redis: 서비스 성능 향상</a></li>
 <li><a href="#">Kafka: 메타데이터 전송 문제</a></li>
 <li><a href="#">Redis: 분산 락을 사용하여 동시성 문제 해결</a></li>
 <li><a href="#">Kafka Retry Que: 실패 트랜잭션 처리</a></li>
